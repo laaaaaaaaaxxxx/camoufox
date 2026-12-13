@@ -8,7 +8,6 @@ oss:自构建
 
 oss:分支
 - What:
-  - 镜像分支为 `main`，补丁分支为 `custom`（默认）。
+  - `main` 是唯一的长期分支，承载全部自有补丁（默认）。
 - Rules:
-  - `main` 只跟进 `upstream/main`；自有补丁只进 `custom`。
-  - `custom` 以上游浏览器 release tag 为同步基线，初始基线为 [v158.0.1-beta.41](https://github.com/daijro/camoufox/releases/tag/v158.0.1-beta.41)。
+  - `main` 以上游浏览器 release tag 为同步基线，初始基线为 [v158.0.1-beta.41](https://github.com/daijro/camoufox/releases/tag/v158.0.1-beta.41)。
